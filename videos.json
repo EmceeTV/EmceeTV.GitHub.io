@@ -1,8 +1,15 @@
 {
-  "updated": "2026-11-29T15:14:15.470Z",
+  "updated": "2026-11-29T21:38:51.828Z",
   "source": "api",
   "channelId": "UCbkiiNUurUSb37QyD-nYZIw",
   "videos": [
+    {
+      "title": "EmceeTV The Podcast Ep 310",
+      "date": "2026-11-29T16:44:34Z",
+      "videoId": "Q7PKloLzfMM",
+      "thumb": "https://i.ytimg.com/vi/Q7PKloLzfMM/maxresdefault.jpg?v=6b0c5675",
+      "durationSeconds": 4614
+    },
     {
       "title": "Stevie Stone Opens Up About Ahdasee Records, New Artists & \"Goat Talk\" | EmceeTV The Podcast Ep. 309",
       "date": "2026-11-29T00:00:07Z",
@@ -37,13 +44,6 @@
       "videoId": "rZhNwRRYxpM",
       "thumb": "https://i.ytimg.com/vi/rZhNwRRYxpM/maxresdefault.jpg",
       "durationSeconds": 3657
-    },
-    {
-      "title": "EmceeTV The Podcast Ep 304 Tino and Smoov G",
-      "date": "2026-11-13T11:18:49Z",
-      "videoId": "9_mbPxJHpQM",
-      "thumb": "https://i.ytimg.com/vi/9_mbPxJHpQM/maxresdefault.jpg",
-      "durationSeconds": 5162
     }
   ]
 }
