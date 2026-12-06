@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-06T15:21:36.435Z",
+  "updated": "2026-12-06T21:44:17.529Z",
   "source": "api",
   "channelId": "UCbkiiNUurUSb37QyD-nYZIw",
   "videos": [
+    {
+      "title": "EmceeTV The Podcast Ep 313 The Sunday Show with Bigg Ray West",
+      "date": "2026-12-06T16:45:01Z",
+      "videoId": "87W_Cz__6xs",
+      "thumb": "https://i.ytimg.com/vi/87W_Cz__6xs/maxresdefault.jpg?v=6b159111",
+      "durationSeconds": 4751
+    },
     {
       "title": "EmceeTV The Podcast Ep 312 with Drama MAFIA",
       "date": "2026-12-04T07:34:14Z",
@@ -37,13 +44,6 @@
       "videoId": "0AlBs45lhLE",
       "thumb": "https://i.ytimg.com/vi/0AlBs45lhLE/maxresdefault.jpg",
       "durationSeconds": 870
-    },
-    {
-      "title": "EmceeTV The Podcast Ep 307",
-      "date": "2026-11-23T06:41:34Z",
-      "videoId": "f-hApyr5v4E",
-      "thumb": "https://i.ytimg.com/vi/f-hApyr5v4E/maxresdefault.jpg",
-      "durationSeconds": 3659
     }
   ]
 }
