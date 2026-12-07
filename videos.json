@@ -1,14 +1,21 @@
 {
-  "updated": "2026-12-07T02:58:27.786Z",
+  "updated": "2026-12-07T18:42:12.218Z",
   "source": "api",
   "channelId": "UCbkiiNUurUSb37QyD-nYZIw",
   "videos": [
     {
+      "title": "EmceeTV The Podcast Ep 314 Unboxing and a Giveaway",
+      "date": "2026-12-07T17:59:32Z",
+      "videoId": "I2P5jmkD3Hw",
+      "thumb": "https://i.ytimg.com/vi/I2P5jmkD3Hw/maxresdefault.jpg?v=6b16f407",
+      "durationSeconds": 2141
+    },
+    {
       "title": "EmceeTV The Podcast Ep 313 The Sunday Show with Bigg Ray West",
-      "date": "2026-12-06T16:45:01Z",
+      "date": "2026-12-07T06:16:44Z",
       "videoId": "87W_Cz__6xs",
-      "thumb": "https://i.ytimg.com/vi/87W_Cz__6xs/maxresdefault.jpg?v=6b159111",
-      "durationSeconds": 4751
+      "thumb": "https://i.ytimg.com/vi/87W_Cz__6xs/maxresdefault.jpg",
+      "durationSeconds": 4748
     },
     {
       "title": "EmceeTV The Podcast Ep 312 with Drama MAFIA",
@@ -37,13 +44,6 @@
       "videoId": "h7i3RSV5lvw",
       "thumb": "https://i.ytimg.com/vi/h7i3RSV5lvw/maxresdefault.jpg",
       "durationSeconds": 1387
-    },
-    {
-      "title": "The Griselda & Mass Appeal Unboxing - EmceeTV The Podcast Ep 308",
-      "date": "2026-11-24T23:30:24Z",
-      "videoId": "0AlBs45lhLE",
-      "thumb": "https://i.ytimg.com/vi/0AlBs45lhLE/maxresdefault.jpg",
-      "durationSeconds": 870
     }
   ]
 }
