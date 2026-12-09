@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-09T06:21:14.818Z",
+  "updated": "2026-12-09T20:07:59.915Z",
   "source": "api",
   "channelId": "UCbkiiNUurUSb37QyD-nYZIw",
   "videos": [
+    {
+      "title": "EmceeTV The Podcast Ep 315 Michael M Jeni",
+      "date": "2026-12-09T18:12:26Z",
+      "videoId": "1dAxDIe5giM",
+      "thumb": "https://i.ytimg.com/vi/1dAxDIe5giM/maxresdefault.jpg?v=6b199a0f",
+      "durationSeconds": 3486
+    },
     {
       "title": "EmceeTV The Podcast Ep 314 Unboxing and a Giveaway",
       "date": "2026-12-08T06:46:19Z",
@@ -37,13 +44,6 @@
       "videoId": "Q7PKloLzfMM",
       "thumb": "https://i.ytimg.com/vi/Q7PKloLzfMM/maxresdefault.jpg",
       "durationSeconds": 4603
-    },
-    {
-      "title": "Stevie Stone Opens Up About Ahdasee Records, New Artists & \"Goat Talk\" | EmceeTV The Podcast Ep. 309",
-      "date": "2026-11-29T00:00:07Z",
-      "videoId": "h7i3RSV5lvw",
-      "thumb": "https://i.ytimg.com/vi/h7i3RSV5lvw/maxresdefault.jpg",
-      "durationSeconds": 1387
     }
   ]
 }
