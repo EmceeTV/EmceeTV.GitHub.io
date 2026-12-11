@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-10T22:05:32.323Z",
+  "updated": "2026-12-11T07:02:56.394Z",
   "source": "api",
   "channelId": "UCbkiiNUurUSb37QyD-nYZIw",
   "videos": [
+    {
+      "title": "EmceeTV The Podcast Ep 317 Loess Hills",
+      "date": "2026-12-10T22:09:33Z",
+      "videoId": "nncGCuyYMNc",
+      "thumb": "https://i.ytimg.com/vi/nncGCuyYMNc/maxresdefault.jpg?v=6b1b231f",
+      "durationSeconds": 2839
+    },
     {
       "title": "EmceeTV The Podcast Ep 316 CY Muzik",
       "date": "2026-12-10T20:00:29Z",
@@ -37,13 +44,6 @@
       "videoId": "DYZLZzk_M1Y",
       "thumb": "https://i.ytimg.com/vi/DYZLZzk_M1Y/maxresdefault.jpg",
       "durationSeconds": 3768
-    },
-    {
-      "title": "EmceeTV The Podcast Ep 311 Sean Vasey",
-      "date": "2026-12-02T07:35:18Z",
-      "videoId": "sx3wWGFM3sM",
-      "thumb": "https://i.ytimg.com/vi/sx3wWGFM3sM/maxresdefault.jpg",
-      "durationSeconds": 4061
     }
   ]
 }
