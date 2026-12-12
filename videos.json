@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:41:12.502Z",
+  "updated": "2026-12-12T21:43:13.392Z",
   "source": "api",
   "channelId": "UCbkiiNUurUSb37QyD-nYZIw",
   "videos": [
@@ -9,13 +9,6 @@
       "videoId": "0t5DuczkdOw",
       "thumb": "https://i.ytimg.com/vi/0t5DuczkdOw/maxresdefault.jpg",
       "durationSeconds": 537
-    },
-    {
-      "title": "EmceeTV The Podcast Ep 318 Unboxing an Upcoming Guest",
-      "date": "2026-12-11T20:29:59Z",
-      "videoId": "u1Sdp7c71HY",
-      "thumb": "https://i.ytimg.com/vi/u1Sdp7c71HY/maxresdefault.jpg",
-      "durationSeconds": 0
     },
     {
       "title": "EmceeTV The Podcast Ep 317 Loess Hills",
@@ -44,6 +37,13 @@
       "videoId": "I2P5jmkD3Hw",
       "thumb": "https://i.ytimg.com/vi/I2P5jmkD3Hw/maxresdefault.jpg",
       "durationSeconds": 2132
+    },
+    {
+      "title": "EmceeTV The Podcast Ep 313 The Sunday Show with Bigg Ray West",
+      "date": "2026-12-07T06:16:44Z",
+      "videoId": "87W_Cz__6xs",
+      "thumb": "https://i.ytimg.com/vi/87W_Cz__6xs/maxresdefault.jpg",
+      "durationSeconds": 4748
     }
   ]
 }
